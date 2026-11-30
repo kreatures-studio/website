@@ -89,6 +89,30 @@ img.addEventListener("click",function(){openBox(img.currentSrc||img.src,img.alt)
 boxClose.addEventListener("click",closeBox);
 box.addEventListener("click",function(e){if(e.target===box){closeBox();}});
 document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!box.hidden){closeBox();}});
+var reel=document.getElementById("reel");
+var reelPlay=document.getElementById("reelPlay");
+if(reel&&reelPlay){
+var reelSrc=reel.getAttribute("data-src");
+var reelEmbed=reel.getAttribute("data-embed");
+if(!reelSrc&&!reelEmbed){reel.classList.add("is-empty");reelPlay.setAttribute("aria-label","Reel disponible próximamente");}
+reelPlay.addEventListener("click",function(){
+if(!reelSrc&&!reelEmbed){return;}
+var el;
+if(reelEmbed){
+el=document.createElement("iframe");
+el.src=reelEmbed+(reelEmbed.indexOf("?")>-1?"&":"?")+"autoplay=1";
+el.allow="autoplay; fullscreen; picture-in-picture";
+el.allowFullscreen=true;
+el.title="Reel de KREA.TURES";
+}else{
+el=document.createElement("video");
+el.src=reelSrc;el.controls=true;el.autoplay=true;el.playsInline=true;
+}
+el.className="reel__media";
+reel.classList.add("is-playing");
+reel.appendChild(el);
+});
+}
 var form=document.getElementById("contactForm");
 var note=document.getElementById("formNote");
 if(form){
