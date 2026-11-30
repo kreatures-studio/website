@@ -43,6 +43,7 @@ section{scroll-margin-top:var(--header-h)}
 .hero__grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4vw,60px);align-items:center;position:relative}
 .kicker{display:inline-flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;border:1px solid rgba(255,255,255,.7);border-radius:999px;padding:8px 14px;margin:0 0 18px}
 .kicker-dot{width:9px;height:9px;border-radius:50%;background:#fff;box-shadow:0 0 0 6px rgba(255,255,255,.25)}
+.hero__title-logo{display:none}
 .hero__title{font-family:var(--display);font-size:clamp(80px,15vw,240px);line-height:.82;margin:0 0 16px;text-shadow:0 16px 34px rgba(0,0,0,.2)}
 .hero__sub{max-width:46ch;font-size:clamp(15px,1.3vw,19px);line-height:1.65;color:rgba(255,255,255,.9)}
 .hero__actions{display:flex;gap:12px;flex-wrap:wrap;margin:22px 0}
@@ -153,6 +154,8 @@ section{scroll-margin-top:var(--header-h)}
 @media (max-width:1080px){.work-grid{columns:2 200px}.cards-3{grid-template-columns:1fr 1fr}.facts{grid-template-columns:1fr 1fr}.team-grid{grid-template-columns:1fr 1fr}}
 @media (max-width:860px){
 .nav{display:none}.burger{display:flex}
+.hero__title-text{display:none}
+.hero__title-logo{display:block;width:min(100%,520px);height:auto;border-radius:18px;box-shadow:0 18px 32px rgba(0,0,0,.2)}
 .brand span{display:none}.brand-logo{display:block}
 .hero__grid{grid-template-columns:1fr;align-items:start}
 .hero__meta{gap:12px}.hero__meta-label{font-size:10px;letter-spacing:.1em}
