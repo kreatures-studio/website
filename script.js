@@ -63,17 +63,11 @@ t.addEventListener("click",function(){
 tags.forEach(function(x){x.classList.remove("is-active");});
 t.classList.add("is-active");
 applyFilter(t.getAttribute("data-filter"));
+var dest=document.getElementById("trabajos");
+if(dest){dest.scrollIntoView({behavior:"smooth"});}
 });
 });
 applyFilter("all");
-Array.prototype.forEach.call(document.querySelectorAll(".svc-key"),function(k){
-k.addEventListener("click",function(){
-var f=k.getAttribute("data-goto");
-var btn=document.querySelector('.tag[data-filter="'+f+'"]');
-if(btn){btn.click();}
-document.getElementById("trabajos").scrollIntoView({behavior:"smooth"});
-});
-});
 var box=document.getElementById("lightbox");
 var boxImg=document.getElementById("lightboxImg");
 var boxCap=document.getElementById("lightboxCap");
