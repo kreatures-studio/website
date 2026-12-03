@@ -121,3 +121,11 @@ if(note){note.textContent="Abriendo tu email para enviar el mensaje…";}
 /* Logo principal: en pantallas táctiles, tocar voltea la tarjeta */
 (function(){var f=document.getElementById('logoFlip');if(!f)return;
 f.addEventListener('click',function(){if(window.matchMedia('(hover:none)').matches)f.classList.toggle('is-flipped')});})();
+
+/* Banda del portfolio: parallax suave del fondo */
+(function(){var b=document.querySelector('[data-parallax]');if(!b||window.matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+var box=b.parentNode,tick=false;
+function upd(){tick=false;var r=box.getBoundingClientRect(),vh=window.innerHeight;if(r.bottom<0||r.top>vh)return;
+var p=(r.top+r.height/2-vh/2);b.style.transform='translate3d(0,'+(p*-0.22).toFixed(1)+'px,0)'}
+function req(){if(!tick){tick=true;requestAnimationFrame(upd)}}
+addEventListener('scroll',req,{passive:true});addEventListener('resize',req);upd();})();
