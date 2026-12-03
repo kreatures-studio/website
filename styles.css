@@ -239,3 +239,26 @@ section{scroll-margin-top:var(--header-h)}
 @media (max-width:640px){.member{gap:14px}.member__photo{height:110px}}
 /* Tags: alineados a la izquierda; la última fila, si salta, se centra (JS) */
 .tags{justify-content:flex-start}
+
+/* Clientes: en móvil y tablet, una sola línea que se desplaza */
+.clients__row--dup{display:none}
+@media (max-width:1024px){
+.clients__marquee{overflow:hidden}
+.clients__track{display:flex;width:max-content;animation:mq 24s linear infinite}
+.clients__row,.clients__row--dup{display:flex;flex-wrap:nowrap;justify-content:flex-start;gap:clamp(40px,9vw,80px);padding-right:clamp(40px,9vw,80px)}
+.clients__row--dup{display:flex}
+.clients__track:hover{animation-play-state:paused}
+.client__link{height:clamp(48px,8vw,72px)}
+}
+@media (max-width:1024px) and (prefers-reduced-motion:reduce){
+.clients__marquee{overflow-x:auto}
+.clients__track{animation:none}
+.clients__row--dup{display:none}
+}
+/* Logo del inicio: sin giro en móvil y tablet */
+@media (max-width:1024px),(hover:none){
+.flip{cursor:default}
+.flip:hover .flip__inner,.flip:focus-visible .flip__inner,.flip.is-flipped .flip__inner{transform:none}
+.flip:hover .flip__front,.flip:focus-visible .flip__front,.flip.is-flipped .flip__front{opacity:1}
+.flip:hover .flip__back,.flip:focus-visible .flip__back,.flip.is-flipped .flip__back{opacity:0}
+}
