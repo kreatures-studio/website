@@ -59,26 +59,36 @@ if(topBg.style.backgroundImage===next)return;
 topBg.style.opacity=0;
 setTimeout(function(){topBg.style.backgroundImage=next;topBg.style.opacity=1;},220);
 }
+var search=document.getElementById("workSearch");
+var currentFilter="production";
 function applyFilter(f){
-var shown=0,imgs=0;
+currentFilter=f;
+var q=search?search.value.trim().toLowerCase():"";
+var total=0,vis=0;
 groups.forEach(function(g){
-var show=(f==="all"||g.getAttribute("data-cat")===f);
+var show=(g.getAttribute("data-cat")===f);
 g.classList.toggle("is-hidden",!show);
-if(show){shown++;imgs+=g.querySelectorAll("img").length;}
+Array.prototype.forEach.call(g.querySelectorAll(".shot"),function(sh){
+var ok=!q||sh.textContent.toLowerCase().indexOf(q)>-1;
+sh.classList.toggle("is-hidden",!ok);
+if(show){total++;if(ok)vis++;}
 });
+});
+tags.forEach(function(t){t.classList.toggle("is-active",t.getAttribute("data-filter")===f);});
 setBandBg(f);
-if(count){count.textContent=imgs+" imágenes";}
+if(count){count.textContent=(q?vis+" / "+total:total)+" trabajos";}
 }
+if(search){search.addEventListener("input",function(){applyFilter(currentFilter);});}
 tags.forEach(function(t){
 t.addEventListener("click",function(){
-tags.forEach(function(x){x.classList.remove("is-active");});
-t.classList.add("is-active");
 applyFilter(t.getAttribute("data-filter"));
+if(!t.closest("#trabajos")){
 var dest=document.getElementById("trabajos");
 if(dest){dest.scrollIntoView({behavior:"smooth"});}
+}
 });
 });
-applyFilter((document.querySelector(".tag.is-active")||tags[0]).getAttribute("data-filter"));
+applyFilter("production");
 var box=document.getElementById("lightbox");
 var boxImg=document.getElementById("lightboxImg");
 var boxCap=document.getElementById("lightboxCap");
@@ -88,8 +98,9 @@ boxImg.src=src;boxImg.alt=alt||"";boxCap.textContent=alt||"";
 box.hidden=false;document.body.style.overflow="hidden";boxClose.focus();
 }
 function closeBox(){box.hidden=true;boxImg.removeAttribute("src");document.body.style.overflow="";}
-Array.prototype.forEach.call(document.querySelectorAll(".work-grid .shot img"),function(img){
-img.addEventListener("click",function(){openBox(img.currentSrc||img.src,img.alt);});
+Array.prototype.forEach.call(document.querySelectorAll(".work-grid .shot"),function(sh){
+var img=sh.querySelector("img");
+sh.addEventListener("click",function(){openBox(img.currentSrc||img.src,img.alt);});
 });
 boxClose.addEventListener("click",closeBox);
 box.addEventListener("click",function(e){if(e.target===box){closeBox();}});

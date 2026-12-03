@@ -165,37 +165,55 @@
 </div>
 <div class="wrap">
 <header class="sec-head reveal">
-<p class="lead">Una selección de nuestro trabajo. Pulsa cualquier imagen para verla en grande.</p>
-<p class="count" id="count" aria-live="polite"></p>
+<p class="lead">Una selección de nuestro trabajo. Pulsa cualquier tarjeta para verla en grande.</p>
 </header>
+<div class="catalog-bar reveal">
+<div class="tags tags--light" role="group" aria-label="Filtrar trabajos por servicio">
+<button class="tag is-active" data-filter="production">Production</button>
+<button class="tag" data-filter="concept">Concept Art</button>
+<button class="tag" data-filter="character">Character</button>
+<button class="tag" data-filter="animation">Animation</button>
+<button class="tag" data-filter="pixel">Pixel Art</button>
+<button class="tag" data-filter="3d">3D</button>
+<button class="tag" data-filter="mobile">Mobile</button>
+<button class="tag" data-filter="vr">VR</button>
+<button class="tag" data-filter="fx">FX</button>
+<button class="tag" data-filter="ui">UI/UX</button>
+<button class="tag" data-filter="editorial">Editorial</button>
+</div>
+<div class="catalog-bar__tools">
+<p class="count" id="count" aria-live="polite"></p>
+<label class="search"><span class="sr-only">Filtrar esta vista</span><input type="search" id="workSearch" placeholder="Filtrar esta vista…" autocomplete="off"></label>
+</div>
+</div>
 <div class="work" id="work">
 <article class="work-group reveal" data-cat="production" data-bg="images/work/production/01.jpg">
 <header><h3>Production</h3><p>Cine, videoclip y audiovisual.</p></header>
 <div class="work-grid">
-<figure class="shot"><img src="images/work/production/01.jpg" alt="Production — cartel de cine" loading="lazy"><figcaption>Cartel · Cine</figcaption></figure>
-<figure class="shot"><img src="images/work/production/02.jpg" alt="Production — logo de estudio colaborador" loading="lazy"><figcaption>Colaboración</figcaption></figure>
-<figure class="shot"><img src="images/work/production/03.jpg" alt="Production — logo de estudio colaborador" loading="lazy"><figcaption>Colaboración</figcaption></figure>
+<figure class="shot"><div class="shot__media"><img src="images/work/production/01.jpg" alt="Production — cartel de cine" loading="lazy"></div><figcaption><span class="shot__cat">Production</span><strong class="shot__title">Cartel · Cine</strong><span class="shot__desc">Cartel de cine</span></figcaption></figure>
+<figure class="shot"><div class="shot__media"><img src="images/work/production/02.jpg" alt="Production — logo de estudio colaborador" loading="lazy"></div><figcaption><span class="shot__cat">Production</span><strong class="shot__title">Colaboración</strong><span class="shot__desc">Logo de estudio colaborador</span></figcaption></figure>
+<figure class="shot"><div class="shot__media"><img src="images/work/production/03.jpg" alt="Production — logo de estudio colaborador" loading="lazy"></div><figcaption><span class="shot__cat">Production</span><strong class="shot__title">Colaboración</strong><span class="shot__desc">Logo de estudio colaborador</span></figcaption></figure>
 </div>
 </article>
 <article class="work-group reveal" data-cat="concept" data-bg="images/work/concept-art/05.jpg">
 <header><h3>Concept Art</h3><p>Key art, props y desarrollo visual.</p></header>
 <div class="work-grid">
-<figure class="shot"><img src="images/work/concept-art/01.jpg" alt="Concept art — key art" loading="lazy"><figcaption>Key art</figcaption></figure>
-<figure class="shot"><img src="images/work/concept-art/02.jpg" alt="Concept art — props" loading="lazy"><figcaption>Props</figcaption></figure>
-<figure class="shot"><img src="images/work/concept-art/03.jpg" alt="Concept art — props" loading="lazy"><figcaption>Props</figcaption></figure>
-<figure class="shot"><img src="images/work/concept-art/04.jpg" alt="Concept art — ilustración" loading="lazy"><figcaption>Ilustración</figcaption></figure>
-<figure class="shot"><img src="images/work/concept-art/05.jpg" alt="Concept art — desarrollo visual" loading="lazy"><figcaption>Visual dev.</figcaption></figure>
+<figure class="shot"><div class="shot__media"><img src="images/work/concept-art/01.jpg" alt="Concept art — key art" loading="lazy"></div><figcaption><span class="shot__cat">Concept Art</span><strong class="shot__title">Key art</strong></figcaption></figure>
+<figure class="shot"><div class="shot__media"><img src="images/work/concept-art/02.jpg" alt="Concept art — props" loading="lazy"></div><figcaption><span class="shot__cat">Concept Art</span><strong class="shot__title">Props</strong></figcaption></figure>
+<figure class="shot"><div class="shot__media"><img src="images/work/concept-art/03.jpg" alt="Concept art — props" loading="lazy"></div><figcaption><span class="shot__cat">Concept Art</span><strong class="shot__title">Props</strong></figcaption></figure>
+<figure class="shot"><div class="shot__media"><img src="images/work/concept-art/04.jpg" alt="Concept art — ilustración" loading="lazy"></div><figcaption><span class="shot__cat">Concept Art</span><strong class="shot__title">Ilustración</strong></figcaption></figure>
+<figure class="shot"><div class="shot__media"><img src="images/work/concept-art/05.jpg" alt="Concept art — desarrollo visual" loading="lazy"></div><figcaption><span class="shot__cat">Concept Art</span><strong class="shot__title">Visual dev.</strong><span class="shot__desc">Desarrollo visual</span></figcaption></figure>
 </div>
 </article>
 <article class="work-group reveal" data-cat="character" data-bg="images/work/character-design/05.jpg">
 <header><h3>Character Design</h3><p>Criaturas, héroes y villanos.</p></header>
 <div class="work-grid">
-<figure class="shot"><img src="images/work/character-design/01.jpg" alt="Character design — criatura" loading="lazy"><figcaption>Criatura 01</figcaption></figure>
-<figure class="shot"><img src="images/work/character-design/02.jpg" alt="Character design — criatura" loading="lazy"><figcaption>Criatura 02</figcaption></figure>
-<figure class="shot"><img src="images/work/character-design/03.jpg" alt="Character design — criatura" loading="lazy"><figcaption>Criatura 03</figcaption></figure>
-<figure class="shot"><img src="images/work/character-design/04.jpg" alt="Character design — criatura" loading="lazy"><figcaption>Criatura 04</figcaption></figure>
-<figure class="shot"><img src="images/work/character-design/05.jpg" alt="Character design — criatura" loading="lazy"><figcaption>Criatura 05</figcaption></figure>
-<figure class="shot"><img src="images/work/character-design/06.jpg" alt="Character design — criatura" loading="lazy"><figcaption>Criatura 06</figcaption></figure>
+<figure class="shot"><div class="shot__media"><img src="images/work/character-design/01.jpg" alt="Character design — criatura" loading="lazy"></div><figcaption><span class="shot__cat">Character Design</span><strong class="shot__title">Criatura 01</strong><span class="shot__desc">Criatura</span></figcaption></figure>
+<figure class="shot"><div class="shot__media"><img src="images/work/character-design/02.jpg" alt="Character design — criatura" loading="lazy"></div><figcaption><span class="shot__cat">Character Design</span><strong class="shot__title">Criatura 02</strong><span class="shot__desc">Criatura</span></figcaption></figure>
+<figure class="shot"><div class="shot__media"><img src="images/work/character-design/03.jpg" alt="Character design — criatura" loading="lazy"></div><figcaption><span class="shot__cat">Character Design</span><strong class="shot__title">Criatura 03</strong><span class="shot__desc">Criatura</span></figcaption></figure>
+<figure class="shot"><div class="shot__media"><img src="images/work/character-design/04.jpg" alt="Character design — criatura" loading="lazy"></div><figcaption><span class="shot__cat">Character Design</span><strong class="shot__title">Criatura 04</strong><span class="shot__desc">Criatura</span></figcaption></figure>
+<figure class="shot"><div class="shot__media"><img src="images/work/character-design/05.jpg" alt="Character design — criatura" loading="lazy"></div><figcaption><span class="shot__cat">Character Design</span><strong class="shot__title">Criatura 05</strong><span class="shot__desc">Criatura</span></figcaption></figure>
+<figure class="shot"><div class="shot__media"><img src="images/work/character-design/06.jpg" alt="Character design — criatura" loading="lazy"></div><figcaption><span class="shot__cat">Character Design</span><strong class="shot__title">Criatura 06</strong><span class="shot__desc">Criatura</span></figcaption></figure>
 </div>
 </article>
 </div>
@@ -203,28 +221,28 @@
 <article class="work-group reveal" data-cat="animation" data-bg="images/work/animation/01.png">
 <header><h3>Animation</h3><p>2D frame a frame y cinematica.</p></header>
 <div class="work-grid">
-<figure class="shot"><img src="images/work/animation/frames.gif" alt="Animación 2D frame a frame — ciclo de 4 frames" loading="lazy"><figcaption>Frames 01–04</figcaption></figure>
-<figure class="shot"><img src="images/work/cleanup/01.png" alt="Clean-up de animación" loading="lazy"><figcaption>Clean-up</figcaption></figure>
+<figure class="shot"><div class="shot__media"><img src="images/work/animation/frames.gif" alt="Animación 2D frame a frame — ciclo de 4 frames" loading="lazy"></div><figcaption><span class="shot__cat">Animation</span><strong class="shot__title">Frames 01–04</strong><span class="shot__desc">Ciclo de 4 frames</span></figcaption></figure>
+<figure class="shot"><div class="shot__media"><img src="images/work/cleanup/01.png" alt="Clean-up de animación" loading="lazy"></div><figcaption><span class="shot__cat">Animation</span><strong class="shot__title">Clean-up</strong><span class="shot__desc">Clean-up de animación</span></figcaption></figure>
 </div>
 </article>
 <article class="work-group reveal" data-cat="pixel" data-bg="images/work/pixel-art/03.png">
 <header><h3>Pixel Art</h3><p>Sprites, tiles y fondos.</p></header>
 <div class="work-grid">
-<figure class="shot"><img src="images/work/pixel-art/01.png" alt="Pixel art — sprite" loading="lazy"><figcaption>Sprite 01</figcaption></figure>
-<figure class="shot"><img src="images/work/pixel-art/02.png" alt="Pixel art — sprite" loading="lazy"><figcaption>Sprite 02</figcaption></figure>
-<figure class="shot"><img src="images/work/pixel-art/03.png" alt="Pixel art — sprite" loading="lazy"><figcaption>Sprite 03</figcaption></figure>
-<figure class="shot"><img src="images/work/pixel-backgrounds/01.jpg" alt="Pixel art — fondo" loading="lazy"><figcaption>Fondo</figcaption></figure>
+<figure class="shot"><div class="shot__media"><img src="images/work/pixel-art/01.png" alt="Pixel art — sprite" loading="lazy"></div><figcaption><span class="shot__cat">Pixel Art</span><strong class="shot__title">Sprite 01</strong><span class="shot__desc">Sprite</span></figcaption></figure>
+<figure class="shot"><div class="shot__media"><img src="images/work/pixel-art/02.png" alt="Pixel art — sprite" loading="lazy"></div><figcaption><span class="shot__cat">Pixel Art</span><strong class="shot__title">Sprite 02</strong><span class="shot__desc">Sprite</span></figcaption></figure>
+<figure class="shot"><div class="shot__media"><img src="images/work/pixel-art/03.png" alt="Pixel art — sprite" loading="lazy"></div><figcaption><span class="shot__cat">Pixel Art</span><strong class="shot__title">Sprite 03</strong><span class="shot__desc">Sprite</span></figcaption></figure>
+<figure class="shot"><div class="shot__media"><img src="images/work/pixel-backgrounds/01.jpg" alt="Pixel art — fondo" loading="lazy"></div><figcaption><span class="shot__cat">Pixel Art</span><strong class="shot__title">Fondo</strong></figcaption></figure>
 </div>
 </article>
 <article class="work-group reveal" data-cat="3d" data-bg="images/work/three-d/01.jpg">
 <header><h3>3D Art</h3><p>Modelado, textura e iluminación.</p></header>
 <div class="work-grid">
-<figure class="shot"><img src="images/work/three-d/01.jpg" alt="3D — render" loading="lazy"><figcaption>Render 01</figcaption></figure>
-<figure class="shot"><img src="images/work/three-d/01.png" alt="3D — personaje" loading="lazy"><figcaption>Personaje</figcaption></figure>
-<figure class="shot"><img src="images/work/three-d/02.jpg" alt="3D — render" loading="lazy"><figcaption>Render 02</figcaption></figure>
-<figure class="shot"><img src="images/work/three-d/02.png" alt="3D — personaje" loading="lazy"><figcaption>Personaje</figcaption></figure>
-<figure class="shot"><img src="images/work/three-d/03.jpg" alt="3D — render" loading="lazy"><figcaption>Render 03</figcaption></figure>
-<figure class="shot"><img src="images/work/three-d/04.jpg" alt="3D — render" loading="lazy"><figcaption>Render 04</figcaption></figure>
+<figure class="shot"><div class="shot__media"><img src="images/work/three-d/01.jpg" alt="3D — render" loading="lazy"></div><figcaption><span class="shot__cat">3D Art</span><strong class="shot__title">Render 01</strong><span class="shot__desc">Render</span></figcaption></figure>
+<figure class="shot"><div class="shot__media"><img src="images/work/three-d/01.png" alt="3D — personaje" loading="lazy"></div><figcaption><span class="shot__cat">3D Art</span><strong class="shot__title">Personaje</strong></figcaption></figure>
+<figure class="shot"><div class="shot__media"><img src="images/work/three-d/02.jpg" alt="3D — render" loading="lazy"></div><figcaption><span class="shot__cat">3D Art</span><strong class="shot__title">Render 02</strong><span class="shot__desc">Render</span></figcaption></figure>
+<figure class="shot"><div class="shot__media"><img src="images/work/three-d/02.png" alt="3D — personaje" loading="lazy"></div><figcaption><span class="shot__cat">3D Art</span><strong class="shot__title">Personaje</strong></figcaption></figure>
+<figure class="shot"><div class="shot__media"><img src="images/work/three-d/03.jpg" alt="3D — render" loading="lazy"></div><figcaption><span class="shot__cat">3D Art</span><strong class="shot__title">Render 03</strong><span class="shot__desc">Render</span></figcaption></figure>
+<figure class="shot"><div class="shot__media"><img src="images/work/three-d/04.jpg" alt="3D — render" loading="lazy"></div><figcaption><span class="shot__cat">3D Art</span><strong class="shot__title">Render 04</strong><span class="shot__desc">Render</span></figcaption></figure>
 </div>
 </article>
 </div>
@@ -232,45 +250,45 @@
 <article class="work-group reveal" data-cat="mobile" data-bg="images/work/mobile/03.png">
 <header><h3>Mobile</h3><p>Arte, UI y desarrollo para móvil.</p></header>
 <div class="work-grid">
-<figure class="shot"><img src="images/work/mobile/01.jpg" alt="Juego móvil — captura" loading="lazy"><figcaption>Captura 01</figcaption></figure>
-<figure class="shot"><img src="images/work/mobile/02.jpg" alt="Juego móvil — captura" loading="lazy"><figcaption>Captura 02</figcaption></figure>
-<figure class="shot"><img src="images/work/mobile/03.png" alt="Juego móvil — captura" loading="lazy"><figcaption>Captura 03</figcaption></figure>
-<figure class="shot"><img src="images/work/mobile/04.jpg" alt="Juego móvil — captura" loading="lazy"><figcaption>Captura 04</figcaption></figure>
+<figure class="shot"><div class="shot__media"><img src="images/work/mobile/01.jpg" alt="Juego móvil — captura" loading="lazy"></div><figcaption><span class="shot__cat">Mobile</span><strong class="shot__title">Captura 01</strong><span class="shot__desc">Captura</span></figcaption></figure>
+<figure class="shot"><div class="shot__media"><img src="images/work/mobile/02.jpg" alt="Juego móvil — captura" loading="lazy"></div><figcaption><span class="shot__cat">Mobile</span><strong class="shot__title">Captura 02</strong><span class="shot__desc">Captura</span></figcaption></figure>
+<figure class="shot"><div class="shot__media"><img src="images/work/mobile/03.png" alt="Juego móvil — captura" loading="lazy"></div><figcaption><span class="shot__cat">Mobile</span><strong class="shot__title">Captura 03</strong><span class="shot__desc">Captura</span></figcaption></figure>
+<figure class="shot"><div class="shot__media"><img src="images/work/mobile/04.jpg" alt="Juego móvil — captura" loading="lazy"></div><figcaption><span class="shot__cat">Mobile</span><strong class="shot__title">Captura 04</strong><span class="shot__desc">Captura</span></figcaption></figure>
 </div>
 </article>
 <article class="work-group reveal" data-cat="vr" data-bg="images/work/vr/01.jpg">
 <header><h3>VR</h3><p>Arte y experiencias para realidad virtual.</p></header>
 <div class="work-grid">
-<figure class="shot"><img src="images/work/vr/01.jpg" alt="VR — captura" loading="lazy"><figcaption>VR 01</figcaption></figure>
-<figure class="shot"><img src="images/work/vr/02.jpg" alt="VR — captura" loading="lazy"><figcaption>VR 02</figcaption></figure>
-<figure class="shot"><img src="images/work/vr/03.jpg" alt="VR — captura" loading="lazy"><figcaption>VR 03</figcaption></figure>
-<figure class="shot"><img src="images/work/vr/04.jpg" alt="VR — captura" loading="lazy"><figcaption>VR 04</figcaption></figure>
+<figure class="shot"><div class="shot__media"><img src="images/work/vr/01.jpg" alt="VR — captura" loading="lazy"></div><figcaption><span class="shot__cat">VR</span><strong class="shot__title">VR 01</strong><span class="shot__desc">Captura</span></figcaption></figure>
+<figure class="shot"><div class="shot__media"><img src="images/work/vr/02.jpg" alt="VR — captura" loading="lazy"></div><figcaption><span class="shot__cat">VR</span><strong class="shot__title">VR 02</strong><span class="shot__desc">Captura</span></figcaption></figure>
+<figure class="shot"><div class="shot__media"><img src="images/work/vr/03.jpg" alt="VR — captura" loading="lazy"></div><figcaption><span class="shot__cat">VR</span><strong class="shot__title">VR 03</strong><span class="shot__desc">Captura</span></figcaption></figure>
+<figure class="shot"><div class="shot__media"><img src="images/work/vr/04.jpg" alt="VR — captura" loading="lazy"></div><figcaption><span class="shot__cat">VR</span><strong class="shot__title">VR 04</strong><span class="shot__desc">Captura</span></figcaption></figure>
 </div>
 </article>
 <article class="work-group reveal" data-cat="fx" data-bg="images/work/fx-shaders/01.jpg">
 <header><h3>FX &amp; Shaders</h3><p>Partículas y efectos que dan vida.</p></header>
 <div class="work-grid">
-<figure class="shot"><img src="images/work/fx-shaders/01.jpg" alt="FX — captura in-game" loading="lazy"><figcaption>FX 01</figcaption></figure>
-<figure class="shot"><img src="images/work/fx-shaders/02.jpg" alt="FX — captura in-game" loading="lazy"><figcaption>FX 02</figcaption></figure>
+<figure class="shot"><div class="shot__media"><img src="images/work/fx-shaders/01.jpg" alt="FX — captura in-game" loading="lazy"></div><figcaption><span class="shot__cat">FX &amp; Shaders</span><strong class="shot__title">FX 01</strong><span class="shot__desc">Captura in-game</span></figcaption></figure>
+<figure class="shot"><div class="shot__media"><img src="images/work/fx-shaders/02.jpg" alt="FX — captura in-game" loading="lazy"></div><figcaption><span class="shot__cat">FX &amp; Shaders</span><strong class="shot__title">FX 02</strong><span class="shot__desc">Captura in-game</span></figcaption></figure>
 </div>
 </article>
 <article class="work-group reveal" data-cat="ui" data-bg="images/work/ui-ux/01.png">
 <header><h3>UI &amp; UX</h3><p>Interfaces pensadas para el jugador.</p></header>
 <div class="work-grid">
-<figure class="shot"><img src="images/work/ui-ux/01.png" alt="UI — interfaz" loading="lazy"><figcaption>Interfaz</figcaption></figure>
-<figure class="shot"><img src="images/work/ui-ux/02.jpg" alt="UI — interfaz" loading="lazy"><figcaption>Pantalla</figcaption></figure>
-<figure class="shot"><img src="images/work/ui-ux/03.jpg" alt="UI — iconos" loading="lazy"><figcaption>Iconos</figcaption></figure>
-<figure class="shot"><img src="images/work/ui-ux/04.jpg" alt="UX — flujo" loading="lazy"><figcaption>Flujo</figcaption></figure>
+<figure class="shot"><div class="shot__media"><img src="images/work/ui-ux/01.png" alt="UI — interfaz" loading="lazy"></div><figcaption><span class="shot__cat">UI &amp; UX</span><strong class="shot__title">Interfaz</strong></figcaption></figure>
+<figure class="shot"><div class="shot__media"><img src="images/work/ui-ux/02.jpg" alt="UI — interfaz" loading="lazy"></div><figcaption><span class="shot__cat">UI &amp; UX</span><strong class="shot__title">Pantalla</strong><span class="shot__desc">Interfaz</span></figcaption></figure>
+<figure class="shot"><div class="shot__media"><img src="images/work/ui-ux/03.jpg" alt="UI — iconos" loading="lazy"></div><figcaption><span class="shot__cat">UI &amp; UX</span><strong class="shot__title">Iconos</strong></figcaption></figure>
+<figure class="shot"><div class="shot__media"><img src="images/work/ui-ux/04.jpg" alt="UX — flujo" loading="lazy"></div><figcaption><span class="shot__cat">UI &amp; UX</span><strong class="shot__title">Flujo</strong></figcaption></figure>
 </div>
 </article>
 <article class="work-group reveal" data-cat="editorial" data-bg="images/work/editorial/03.jpg">
 <header><h3>Editorial</h3><p>Ilustración editorial y juegos de mesa.</p></header>
 <div class="work-grid">
-<figure class="shot"><img src="images/work/editorial/01.jpg" alt="Ilustración editorial" loading="lazy"><figcaption>Ilus. 01</figcaption></figure>
-<figure class="shot"><img src="images/work/editorial/02.jpg" alt="Ilustración editorial" loading="lazy"><figcaption>Ilus. 02</figcaption></figure>
-<figure class="shot"><img src="images/work/editorial/03.jpg" alt="Ilustración editorial" loading="lazy"><figcaption>Ilus. 03</figcaption></figure>
-<figure class="shot"><img src="images/work/editorial/04.jpg" alt="Ilustración editorial" loading="lazy"><figcaption>Ilus. 04</figcaption></figure>
-<figure class="shot"><img src="images/work/editorial/05.jpg" alt="Ilustración editorial" loading="lazy"><figcaption>Ilus. 05</figcaption></figure>
+<figure class="shot"><div class="shot__media"><img src="images/work/editorial/01.jpg" alt="Ilustración editorial" loading="lazy"></div><figcaption><span class="shot__cat">Editorial</span><strong class="shot__title">Ilus. 01</strong><span class="shot__desc">Ilustración editorial</span></figcaption></figure>
+<figure class="shot"><div class="shot__media"><img src="images/work/editorial/02.jpg" alt="Ilustración editorial" loading="lazy"></div><figcaption><span class="shot__cat">Editorial</span><strong class="shot__title">Ilus. 02</strong><span class="shot__desc">Ilustración editorial</span></figcaption></figure>
+<figure class="shot"><div class="shot__media"><img src="images/work/editorial/03.jpg" alt="Ilustración editorial" loading="lazy"></div><figcaption><span class="shot__cat">Editorial</span><strong class="shot__title">Ilus. 03</strong><span class="shot__desc">Ilustración editorial</span></figcaption></figure>
+<figure class="shot"><div class="shot__media"><img src="images/work/editorial/04.jpg" alt="Ilustración editorial" loading="lazy"></div><figcaption><span class="shot__cat">Editorial</span><strong class="shot__title">Ilus. 04</strong><span class="shot__desc">Ilustración editorial</span></figcaption></figure>
+<figure class="shot"><div class="shot__media"><img src="images/work/editorial/05.jpg" alt="Ilustración editorial" loading="lazy"></div><figcaption><span class="shot__cat">Editorial</span><strong class="shot__title">Ilus. 05</strong><span class="shot__desc">Ilustración editorial</span></figcaption></figure>
 </div>
 </article>
 </div>
