@@ -216,12 +216,17 @@ section{scroll-margin-top:var(--header-h)}
 
 /* Barra del catálogo: filtros + buscador */
 .catalog-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 24px;margin:6px 0 26px;padding-bottom:18px;border-bottom:1px solid rgba(39,39,39,.14)}
-.tags--light{margin:0;gap:8px}
-.tags--light .tag{border:1.5px solid rgba(39,39,39,.25);color:var(--ink);padding:8px 16px;font-size:14px;border-radius:999px}
-.tags--light .tag:hover{background:rgba(39,39,39,.06)}
-.tags--light .tag.is-active{background:var(--red);border-color:var(--red);color:#fff;font-weight:600}
 .catalog-bar__tools{display:flex;align-items:center;gap:18px;margin-left:auto}
 .catalog-bar .count{margin:0;white-space:nowrap}
 .search input{font:inherit;font-size:14px;width:min(260px,60vw);padding:9px 14px;border:1.5px solid rgba(39,39,39,.25);background:#fff;color:var(--ink);border-radius:0;outline:none}
 .search input:focus{border-color:var(--red)}
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* Tags sobre la cabecera del portfolio: una sola línea, la segunda fila (si la hay) centrada */
+.tags--band{margin:clamp(16px,3vh,28px) 0 0;gap:8px;justify-content:center}
+.tags--band .tag{padding:9px 18px;font-size:15px;white-space:nowrap}
+@media (max-width:640px){.tags--band .tag{padding:8px 14px;font-size:14px}}
+.catalog-bar{justify-content:flex-end}
+.tags--band .tag{background:rgba(20,20,20,.5);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
+.tags--band .tag:hover{background:rgba(20,20,20,.7)}
+.tags--band .tag.is-active{background:#fff;color:var(--ink)}
