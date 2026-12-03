@@ -49,6 +49,16 @@ Array.prototype.forEach.call(document.querySelectorAll(".reveal"),function(el){e
 var tags=Array.prototype.slice.call(document.querySelectorAll(".tag"));
 var groups=Array.prototype.slice.call(document.querySelectorAll(".work-group"));
 var count=document.getElementById("count");
+var topBg=document.querySelector("#portfolioBand .band__bg");
+var topBgDefault=topBg?topBg.style.backgroundImage:"";
+function setBandBg(f){
+if(!topBg)return;
+var g=groups.filter(function(x){return x.getAttribute("data-cat")===f})[0];
+var next=g?"url("+g.getAttribute("data-bg")+")":topBgDefault;
+if(topBg.style.backgroundImage===next)return;
+topBg.style.opacity=0;
+setTimeout(function(){topBg.style.backgroundImage=next;topBg.style.opacity=1;},220);
+}
 function applyFilter(f){
 var shown=0,imgs=0;
 groups.forEach(function(g){
@@ -56,13 +66,15 @@ var show=(f==="all"||g.getAttribute("data-cat")===f);
 g.classList.toggle("is-hidden",!show);
 if(show){shown++;imgs+=g.querySelectorAll("img").length;}
 });
+setBandBg(f);
 if(count){count.textContent=(f==="all"?"Mostrando todo":("Filtro: "+f))+" · "+shown+" bloques · "+imgs+" imágenes";}
 }
 tags.forEach(function(t){
 t.addEventListener("click",function(){
+var was=t.classList.contains("is-active");
 tags.forEach(function(x){x.classList.remove("is-active");});
-t.classList.add("is-active");
-applyFilter(t.getAttribute("data-filter"));
+if(!was){t.classList.add("is-active");}
+applyFilter(was?"all":t.getAttribute("data-filter"));
 var dest=document.getElementById("trabajos");
 if(dest){dest.scrollIntoView({behavior:"smooth"});}
 });
@@ -122,10 +134,12 @@ if(note){note.textContent="Abriendo tu email para enviar el mensaje…";}
 (function(){var f=document.getElementById('logoFlip');if(!f)return;
 f.addEventListener('click',function(){if(window.matchMedia('(hover:none)').matches)f.classList.toggle('is-flipped')});})();
 
-/* Banda del portfolio: parallax suave del fondo */
-(function(){var b=document.querySelector('[data-parallax]');if(!b||window.matchMedia('(prefers-reduced-motion:reduce)').matches)return;
-var box=b.parentNode,tick=false;
-function upd(){tick=false;var r=box.getBoundingClientRect(),vh=window.innerHeight;if(r.bottom<0||r.top>vh)return;
-var p=(r.top+r.height/2-vh/2);b.style.transform='translate3d(0,'+(p*-0.22).toFixed(1)+'px,0)'}
+/* Bandas del portfolio: parallax suave del fondo */
+(function(){var bgs=Array.prototype.slice.call(document.querySelectorAll('[data-parallax]'));
+if(!bgs.length||window.matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+var tick=false;
+function upd(){tick=false;var vh=window.innerHeight;
+bgs.forEach(function(b){var r=b.parentNode.getBoundingClientRect();if(r.bottom<0||r.top>vh)return;
+var p=(r.top+r.height/2-vh/2);b.style.transform='translate3d(0,'+(p*-0.22).toFixed(1)+'px,0)'})}
 function req(){if(!tick){tick=true;requestAnimationFrame(upd)}}
 addEventListener('scroll',req,{passive:true});addEventListener('resize',req);upd();})();
