@@ -178,11 +178,7 @@ section{scroll-margin-top:var(--header-h)}
 .client__link img{height:100%;width:auto;max-width:210px;object-fit:contain;display:block}
 .client__word{font-family:var(--display);font-size:clamp(34px,5vh,48px);letter-spacing:.04em;line-height:1}
 .client__word i{font-style:normal;color:var(--red)}
-.client__visit{position:absolute;left:50%;bottom:-18px;transform:translate(-50%,4px);font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap;color:var(--red);opacity:0;transition:opacity .25s,transform .25s;pointer-events:none}
 .client__link:hover,.client__link:focus-visible{opacity:1;transform:translateY(-3px)}
-.client__link:hover .client__visit,.client__link:focus-visible .client__visit{opacity:1;transform:translate(-50%,0)}
-.client__link:focus-visible{outline:2px solid var(--red);outline-offset:6px}
-@media (hover:none){.client__visit{display:none}}
 
 /* Logo principal: giro de tarjeta con la rata */
 .flip{display:inline-block;perspective:1000px;cursor:pointer;outline:none}
