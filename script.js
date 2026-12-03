@@ -67,19 +67,18 @@ g.classList.toggle("is-hidden",!show);
 if(show){shown++;imgs+=g.querySelectorAll("img").length;}
 });
 setBandBg(f);
-if(count){count.textContent=(f==="all"?"Mostrando todo":("Filtro: "+f))+" · "+shown+" bloques · "+imgs+" imágenes";}
+if(count){count.textContent=imgs+" imágenes";}
 }
 tags.forEach(function(t){
 t.addEventListener("click",function(){
-var was=t.classList.contains("is-active");
 tags.forEach(function(x){x.classList.remove("is-active");});
-if(!was){t.classList.add("is-active");}
-applyFilter(was?"all":t.getAttribute("data-filter"));
+t.classList.add("is-active");
+applyFilter(t.getAttribute("data-filter"));
 var dest=document.getElementById("trabajos");
 if(dest){dest.scrollIntoView({behavior:"smooth"});}
 });
 });
-applyFilter("all");
+applyFilter((document.querySelector(".tag.is-active")||tags[0]).getAttribute("data-filter"));
 var box=document.getElementById("lightbox");
 var boxImg=document.getElementById("lightboxImg");
 var boxCap=document.getElementById("lightboxCap");
