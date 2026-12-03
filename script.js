@@ -153,3 +153,17 @@ bgs.forEach(function(b){var r=b.parentNode.getBoundingClientRect();if(r.bottom<0
 var p=(r.top+r.height/2-vh/2);b.style.transform='translate3d(0,'+(p*-0.22).toFixed(1)+'px,0)'})}
 function req(){if(!tick){tick=true;requestAnimationFrame(upd)}}
 addEventListener('scroll',req,{passive:true});addEventListener('resize',req);upd();})();
+
+/* Tags de Servicios: a la izquierda, y si hay salto de línea la última fila se centra */
+(function(){var box=document.querySelector("#servicios .tags");if(!box)return;
+var chips=Array.prototype.slice.call(box.querySelectorAll(".tag"));
+function layout(){chips.forEach(function(c){c.style.marginLeft="";});
+var rows=[],top=null;chips.forEach(function(c){var t=c.offsetTop;if(t!==top){rows.push([]);top=t;}rows[rows.length-1].push(c);});
+if(rows.length<2)return;
+var last=rows[rows.length-1],first=last[0],end=last[last.length-1];
+var w=end.offsetLeft+end.offsetWidth-first.offsetLeft;
+var m=(box.clientWidth-w)/2-first.offsetLeft+box.offsetLeft*0;
+first.style.marginLeft=Math.max(0,m)+"px";}
+layout();addEventListener("resize",layout);
+if(document.fonts&&document.fonts.ready){document.fonts.ready.then(layout);}
+addEventListener("load",layout);})();
