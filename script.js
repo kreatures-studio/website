@@ -117,3 +117,7 @@ if(note){note.textContent="Abriendo tu email para enviar el mensaje…";}
 })();
 
 
+
+/* Logo principal: en pantallas táctiles, tocar voltea la tarjeta */
+(function(){var f=document.getElementById('logoFlip');if(!f)return;
+f.addEventListener('click',function(){if(window.matchMedia('(hover:none)').matches)f.classList.toggle('is-flipped')});})();

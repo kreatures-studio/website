@@ -183,3 +183,18 @@ section{scroll-margin-top:var(--header-h)}
 .client__link:hover .client__visit,.client__link:focus-visible .client__visit{opacity:1;transform:translate(-50%,0)}
 .client__link:focus-visible{outline:2px solid var(--red);outline-offset:6px}
 @media (hover:none){.client__visit{display:none}}
+
+/* Logo principal: giro de tarjeta con la rata */
+.flip{display:inline-block;perspective:1000px;cursor:pointer;outline:none}
+.flip__inner{display:grid;transform-style:preserve-3d;transition:transform .75s cubic-bezier(.4,.2,.2,1)}
+.flip__face{grid-area:1/1;display:block;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.flip__back{transform:rotateY(180deg);position:relative}
+.flip__back img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 14px 26px rgba(0,0,0,.2))}
+.flip:hover .flip__inner,.flip:focus-visible .flip__inner,.flip.is-flipped .flip__inner{transform:rotateY(180deg)}
+@media (prefers-reduced-motion:reduce){
+.flip__inner{transform-style:flat;transition:none}
+.flip__face{transition:opacity .3s;backface-visibility:visible}
+.flip__back{transform:none;opacity:0}
+.flip:hover .flip__inner,.flip:focus-visible .flip__inner,.flip.is-flipped .flip__inner{transform:none}
+.flip:hover .flip__front,.flip:focus-visible .flip__front,.flip.is-flipped .flip__front{opacity:0}
+.flip:hover .flip__back,.flip:focus-visible .flip__back,.flip.is-flipped .flip__back{opacity:1}}
